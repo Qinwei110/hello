@@ -1,1 +1,8 @@
 # hello repo
+
+
+
+
+mysql
+
+nginx
